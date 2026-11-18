@@ -84,8 +84,6 @@ Beyond research, I am a proficient **Data Scientist** with hands-on expertise in
 
 > **🔗 [Check out my repositories below for source code and documentation!]**
 
-* ❤️ **Heart Disease Prediction:** Built and evaluated multiple predictive ML classification models for cardiovascular risk assessment.
-* 🤟 **Arabic Sign Language CV:** Developed a Convolutional Neural Network (CNN) architecture to accurately classify and translate Arabic sign language.
 * 💬 **Spam Message NLP:** Engineered a binary classification NLP pipeline with advanced feature extraction.
 * 📊 **Predictive Maintenance Dashboard:** Designed an interactive Power BI dashboard featuring DAX modeling, Pareto analysis, and critical KPI tracking for failure analysis.
 

@@ -82,7 +82,7 @@ Beyond research, I am a proficient **Data Scientist** with hands-on expertise in
 
 ## 🚀 Applied Projects
 
-> **🔗 [Check out my repositories below for source code and documentation!]**
+> 
 
 * 💬 **Spam Message NLP:** Engineered a binary classification NLP pipeline with advanced feature extraction.
 * 📊 **Predictive Maintenance Dashboard:** Designed an interactive Power BI dashboard featuring DAX modeling, Pareto analysis, and critical KPI tracking for failure analysis.

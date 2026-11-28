@@ -99,7 +99,7 @@ Beyond research, I am a proficient **Data Scientist** with hands-on expertise in
 ## 🎓 Education
 
 **B.Sc. in Artificial Intelligence**  
-*Faculty of Computers & Artificial Intelligence, Benha University* (2023 – Expected 2027) | **CGPA: 3.35 / 4.00**
+*Faculty of Computers & Artificial Intelligence, Benha University* (2023 – Expected 2027)**
 
 <details>
 <summary><b>📚 Click to view Key Academic Coursework</b></summary>
